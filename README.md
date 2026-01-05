@@ -30,9 +30,9 @@ Ceacer VPN 团队长期专注于网络安全和加密技术研发，所有协议
 下载与使用
 立即下载 Ceacer VPN 最新版，体验极速、安全的上网体验：
 
-官方网站：ceacer.com
+官方网站：[ceacer.cn](https://blog.ceacer.cn/ceacervpn/)
 
-Android 下载：点我下载
+Android 下载：[点我下载](https://ceacer.cn/qsy/v/ceacervpn.apk)
 
 iOS 下载：待开发
 
